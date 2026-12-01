@@ -18,13 +18,11 @@ Eight years in product across telecoms and health tech. Computer science degree 
 **[Nonet](https://nonet-nine.vercel.app)** has one shared Sudoku a day, an archive you can dip into without losing your streak, and unlimited practice. Streaks come from real solves, not taps.
 `TypeScript` `pnpm workspaces`
 
-Smaller things: [a save-file editor for Hollywood Animal](https://hollywoodanimaleditor.vercel.app) that runs entirely in the browser, and [Festify](https://festify-jade.vercel.app), which turns your Spotify history into a festival poster.
-
 ---
 
 ## The thinking behind them
 
-The repos carry docs as well as code. If you want to see how I decide things:
+The repos carry docs and code. If you want to see how I decide things:
 
 | | |
 |---|---|
